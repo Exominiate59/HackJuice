@@ -12,11 +12,11 @@
 
 ![post request](images/post_request_upload_type.png)
 
-3- Une fois la requête interceptée, changer les paramètres de la requête pour mettre un fichier qui est ni un .pdf et ni un .zip
+3- Une fois la requête interceptée, changer les paramètres "filename" et "Content-Type" de la requête pour mettre un fichier qui est ni un .pdf et ni un .zip
 
 ![change request](images/change_request_upload_type.png)
 
-4- Une fois cette action effectuée fermer le repeater dans BurpSuite
+4- Une fois cette action effectuée, fermer le repeater dans BurpSuite
 
 5- Cela va ensuite nous afficher le challenge réussi dans la page du Juice Shop
 
