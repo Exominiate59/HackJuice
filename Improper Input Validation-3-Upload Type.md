@@ -16,9 +16,11 @@
 
 ![change request](images/change_request_upload_type.png)
 
-4- Une fois cette action effectuée, fermer le repeater dans BurpSuite
+4- Appuyez ensuite sur le bouton "Send" qui va renvoyer la requête
 
-5- Cela va ensuite nous afficher le challenge réussi dans la page du Juice Shop
+5- Une fois cette action effectuée, fermer le repeater dans BurpSuite
+
+6- Cela va ensuite nous afficher le challenge réussi dans la page du Juice Shop
 
 ### Tools used :
 
