@@ -19,7 +19,7 @@
 
 ![change param request](images/manipulate_basket_request_change_param.png)
 
-4- Cela va ensuite nous afficher le challenge réussi dans la page du Juice Shop
+5- Cela va ensuite nous afficher le challenge réussi dans la page du Juice Shop
 
 ### Tools used :
 
