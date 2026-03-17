@@ -53,4 +53,4 @@ Cette vulnérabilité permet à un attaquant d'obtenir des services payants sans
 
 ## 4) Actions :
 
-- Mettre en place un contrôle qui permet de détecter la modification d'une requête et donc la bloquer
+- Mettre en place un contrôle qui permet de détecter la modification d'une requête et donc de la bloquer
