@@ -1,4 +1,4 @@
-# Nested Easter Egg
+# Easter Egg
 
 ## 1) Méthodologie :
 
