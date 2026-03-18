@@ -35,7 +35,7 @@
 
 - Faible
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant d'accéder à des informations internes de l'applications censé être privées.
 

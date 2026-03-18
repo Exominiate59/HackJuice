@@ -42,7 +42,7 @@
 
 - Moyenne
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité peut permettre à un attaquant de téléverser des fichiers trop volumineux.
 

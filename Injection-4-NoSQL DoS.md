@@ -38,7 +38,7 @@ https://ctf.juice.cyber.epitest.eu/rest/products/sleep(1000)/reviews
 
 - Élevée
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant de dégrader les performances du serveur de l'application.
 

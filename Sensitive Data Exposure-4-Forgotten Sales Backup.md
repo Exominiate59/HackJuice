@@ -35,7 +35,7 @@ https://ctf.juice.cyber.epitest.eu/ftp/coupons_2013.md.bak%2500.md
 
 - Moyenne
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant de télécharger des fichiers contenant potentiellement des données sensibles.
 

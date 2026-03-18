@@ -38,7 +38,7 @@
 
 - Moyenne
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant de manipuler les montants financiers de l'application.
 

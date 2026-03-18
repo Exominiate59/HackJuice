@@ -43,7 +43,7 @@
 
 - Élevée
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant d'obtenir des services payants sans effectuer de paiement.
 

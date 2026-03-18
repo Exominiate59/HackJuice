@@ -42,7 +42,7 @@
 
 - Élevé
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité peut permettre à un attaquant de téléverser des fichiers malveillants sur le serveur. Cela peut impacter plusieurs impacts de sécurité.
 

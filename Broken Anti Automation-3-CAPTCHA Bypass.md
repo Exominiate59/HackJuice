@@ -41,7 +41,7 @@
 
 - Moyenne
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant d'automatiser l'envoie de requêtes sans être bloqués par le CAPTCHA.
 

@@ -41,7 +41,7 @@ Le fr_FR correspondant au language choisit
 
 - Faible
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant de manipuler les paramètres de langue de l'application
 

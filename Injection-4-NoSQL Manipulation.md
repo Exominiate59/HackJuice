@@ -45,7 +45,7 @@
 
 - Élevée
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant de manipuler des requêtes envoyées à la base de données et d'accéder à des informations sensibles.
 

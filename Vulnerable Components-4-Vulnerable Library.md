@@ -43,7 +43,7 @@ Cette librairie est vulnérable à la CVE-2020-15084 qui inclut les versions inf
 
 - Élevée
 
-## 3) Risks :
+## 3) Risques :
 
 Cette vulnérabilité permet à un attaquant d'exploiter des failles connues de la bibliothèque utilisée.
 
