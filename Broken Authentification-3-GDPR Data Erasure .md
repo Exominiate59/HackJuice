@@ -42,7 +42,7 @@ En mot de passe on peut mettre ce qu'on veut ça serai ignorer grâce à l'injec
 
 ### Criticité :
 
-- Élevée
+- Moyenn
 
 ## 3) Risques :
 
