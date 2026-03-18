@@ -6,7 +6,7 @@
 
 1- Le but de ce challenge est de s'identifier en tant q'un utilisateur qui n'existe pas
 
-2- Dans un autre challenge, heureusement, nous avons vu comment récupérer toute le contenu de la base de donnée avec l'url suivante :
+2- Dans un autre challenge, heureusement, nous avons vu comment récupérer tout le contenu de la base de donnée avec l'url suivante :
 ```txt
 https://ctf.juice.cyber.epitest.eu/rest/products/search?q=%27))+UNION+SELECT+password,email,role,id,5,6,7,8,9+FROM+Users+--
 ```
@@ -32,7 +32,7 @@ En mot de passe on peut mettre ce qu'on veut ça serai ignorer grâce à l'injec
 
 ### Name :
 
-- Inejction SQL (CWE-89)
+- Injection SQL (CWE-89)
 
 ### Composants affectés :
 
