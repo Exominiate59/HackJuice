@@ -43,7 +43,7 @@
 
 ### Criticité :
 
-- Élevée
+- Critique
 
 ## 3) Risques :
 

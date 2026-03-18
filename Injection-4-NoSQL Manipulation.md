@@ -39,8 +39,6 @@
 
 - Base de données NoSQL
 
-- API de gestion des reviews
-
 ### Criticité :
 
 - Élevée

@@ -36,7 +36,7 @@ https://ctf.juice.cyber.epitest.eu/rest/products/sleep(1000)/reviews
 
 ### Criticité :
 
-- Élevée
+- Critique
 
 ## 3) Risques :
 
