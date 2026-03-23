@@ -54,7 +54,7 @@ et une requête POST:
 
 ## 3) Risques :
 
-Cette vulnérabilité permet à un attaquant de compromettre entièrement le sysème d'authentification.
+Cette vulnérabilité permet à un attaquant de compromettre entièrement le système d'authentification.
 
 Les impacts possiblent incluent :
 
